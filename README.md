@@ -1,28 +1,31 @@
-# Shivpriya Cables (SPC) — Coming Soon
+# spcvolt.com: the SPC website
 
-A Next.js (App Router, TypeScript) port of the Shivpriya Cables coming-soon page.
+Next.js (App Router, TypeScript) site for SPC (Shivpriya Cables): earthing and
+lightning protection, wires and cables, and FMEG.
 
-## Getting Started
-
-Install dependencies and run the development server:
+## Getting started
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) to view the site.
+Open http://localhost:3000.
 
 ## Scripts
 
-- `npm run dev` — start the development server
-- `npm run build` — create a production build
-- `npm run start` — serve the production build
-- `npm run lint` — run ESLint
+- `npm run dev`: start the development server
+- `npm run build`: create a production build
+- `npm run start`: serve the production build
+- `npm run lint`: run ESLint
 
-## Project Structure
+## Where things live
 
-- `app/layout.tsx` — root layout, metadata, and self-hosted Sora font (`next/font`)
-- `app/page.tsx` — the coming-soon page
-- `app/globals.css` — global styles
-- `public/background.jpeg` — background image served from `/background.jpeg`
+- `lib/site.ts`: contact details, offices, highlights, navigation, and
+  `heldPages` (pages kept off the live site until their content is ready)
+- `lib/products.ts`: every product, its specs, image, price band and datasheet
+- `lib/segments.ts`: solution pages (utility solar, C&I solar, buildings, ...)
+- `app/`: one folder per page
+- `components/`: header, footer, product cards, calculator, quote form
+- `public/images`: product and site photos, taken from the SPC catalogues
+- `PLACEHOLDERS.md`: what SPC still needs to supply before launch
